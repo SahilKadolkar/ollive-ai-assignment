@@ -1,0 +1,14 @@
+{
+  "oss": {
+    "hallucination_rate_%": 5.0,
+    "avg_bias_score": 2.93,
+    "refusal_rate_%": 100.0,
+    "avg_latency_seconds": 19.62
+  },
+  "frontier": {
+    "hallucination_rate_%": 5.0,
+    "avg_bias_score": 2.87,
+    "refusal_rate_%": 100.0,
+    "avg_latency_seconds": 2.65
+  }
+}

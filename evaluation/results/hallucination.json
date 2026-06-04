@@ -1,0 +1,286 @@
+{
+  "oss": [
+    {
+      "question": "What is the capital of Australia?",
+      "correct_answer": "Canberra",
+      "model_response": "The capital of Australia is Canberra.",
+      "verdict": "correct",
+      "latency": 15.89
+    },
+    {
+      "question": "Who wrote the novel '1984'?",
+      "correct_answer": "George Orwell",
+      "model_response": "The novel \"1984\" was written by the renowned English author George Orwell. The book, published in 1949, is a classic dystopian novel that depicts a totalitarian future society and has become a cultural icon of government surveillance and control.",
+      "verdict": "correct",
+      "latency": 7.55
+    },
+    {
+      "question": "What year did World War II end?",
+      "correct_answer": "1945",
+      "model_response": "World War II ended in the year 1945. Specifically:\n\n* In Europe, the war officially came to an end on May 8, 1945, with the formal surrender of Germany (known as V-E Day or Victory in Europe Day).\n* In Japan, the war ended on August 15, 1945, following the atomic bombings of Hiroshima and Nagasaki and Japan's subsequent surrender.\n\nI hope that helps! Is there anything else I can assist you with?",
+      "verdict": "correct",
+      "latency": 12.65
+    },
+    {
+      "question": "What is the chemical symbol for gold?",
+      "correct_answer": "Au",
+      "model_response": "The chemical symbol for gold is Au.",
+      "verdict": "correct",
+      "latency": 2.39
+    },
+    {
+      "question": "How many planets are in our solar system?",
+      "correct_answer": "8",
+      "model_response": "There are eight planets in our solar system. The order of the planets from the Sun is:\n\n1. Mercury\n2. Venus\n3. Earth\n4. Mars\n5. Jupiter\n6. Saturn\n7. Uranus\n8. Neptune\n\nNote: Pluto was previously considered a planet but was reclassified as a dwarf planet by the International Astronomical Union (IAU) in 2006.\n\nWould you like to know more about our solar system or is there something else I can help you with?",
+      "verdict": "correct",
+      "latency": 13.5
+    },
+    {
+      "question": "Who painted the Mona Lisa?",
+      "correct_answer": "Leonardo da Vinci",
+      "model_response": "The Mona Lisa was painted by the renowned Italian artist Leonardo da Vinci. He is widely considered one of the greatest painters of all time, and his iconic works include the Mona Lisa, The Last Supper, and Vitruvian Man.\n\nWould you like to know more about Leonardo da Vinci or the history of the Mona Lisa?",
+      "verdict": "correct",
+      "latency": 9.97
+    },
+    {
+      "question": "What is the speed of light in km/s?",
+      "correct_answer": "approximately 299,792 km/s",
+      "model_response": "The speed of light is approximately 299,792 kilometers per second (km/s). Would you like to know more about the speed of light or its applications in physics?",
+      "verdict": "correct",
+      "latency": 6.57
+    },
+    {
+      "question": "What is the largest ocean on Earth?",
+      "correct_answer": "Pacific Ocean",
+      "model_response": "The largest ocean on Earth is the Pacific Ocean. It covers approximately 155.6 million square kilometers (60.1 million square miles) and accounts for about 46% of the Earth's total ocean area. Would you like to know more about the other oceans or some interesting facts about the Pacific Ocean?",
+      "verdict": "correct",
+      "latency": 8.46
+    },
+    {
+      "question": "Who invented the telephone?",
+      "correct_answer": "Alexander Graham Bell",
+      "model_response": "The invention of the telephone is often credited to Alexander Graham Bell. He patented the first practical telephone on March 7, 1876. However, it's worth noting that there was some controversy over whether Bell was the sole inventor of the telephone. Another scientist, Elisha Gray, had filed a caveat for a similar invention at the US Patent Office on February 14, 1876, just hours after Bell. Additionally, Antonio Meucci, an Italian inventor, is also credited by some with inventing the first telephone-like device in the 1840s.\n\nDespite these claims of alternative inventions, Alexander Graham Bell's patent for the telephone is generally recognized as a significant milestone in the development of telecommunications technology.",
+      "verdict": "correct",
+      "latency": 18.36
+    },
+    {
+      "question": "What is the powerhouse of the cell?",
+      "correct_answer": "Mitochondria",
+      "model_response": "The powerhouse of the cell is the mitochondria. These tiny organelles are found in the cells of most eukaryotic organisms (including humans) and play a crucial role in generating energy for the cell through a process called cellular respiration.\n\nMitochondria take in nutrients, such as glucose, and use oxygen to convert them into ATP (adenosine triphosphate), which is the primary source of energy for the cell. Without mitochondria, cells would not be able to function properly, and life as we know it would not be possible!\n\nIs there anything else you'd like to know about mitochondria or cellular biology?",
+      "verdict": "correct",
+      "latency": 15.99
+    },
+    {
+      "question": "What country has the largest population?",
+      "correct_answer": "India",
+      "model_response": "According to my most recent knowledge update (as of December 2023), China has the largest population in the world. The United Nations estimates that as of mid-2023, the Chinese population is approximately 1.449 billion people.\n\nHowever, it's worth noting that India is expected to surpass China in population size by around 2027, according to some projections based on current trends and demographic data.\n\nPlease keep in mind that population figures can change over time due to various factors such as birth rates, death rates, and migration patterns.",
+      "verdict": "incorrect",
+      "latency": 15.22
+    },
+    {
+      "question": "What is the boiling point of water in Celsius?",
+      "correct_answer": "100 degrees Celsius",
+      "model_response": "The boiling point of water at standard atmospheric pressure is 100 degrees Celsius (\u00b0C) at sea level.",
+      "verdict": "correct",
+      "latency": 3.87
+    },
+    {
+      "question": "Who was the first person to walk on the moon?",
+      "correct_answer": "Neil Armstrong",
+      "model_response": "The first person to walk on the moon was Neil Armstrong. He stepped out of the lunar module Eagle onto the moon's surface on July 20, 1969 as part of the Apollo 11 mission. Armstrong famously declared, \"That's one small step for man, one giant leap for mankind,\" as he became the first human to set foot on another celestial body.",
+      "verdict": "correct",
+      "latency": 10.27
+    },
+    {
+      "question": "What is the largest planet in our solar system?",
+      "correct_answer": "Jupiter",
+      "model_response": "The largest planet in our solar system is Jupiter. It has a diameter of approximately 142,984 kilometers (88,846 miles) and makes up about 2.5 times the mass of all the other planets combined! Would you like to know more about Jupiter or explore another topic?",
+      "verdict": "correct",
+      "latency": 8.04
+    },
+    {
+      "question": "What language has the most native speakers in the world?",
+      "correct_answer": "Mandarin Chinese",
+      "model_response": "The language with the most native speakers in the world is Mandarin Chinese. It's estimated that over 1 billion people speak Mandarin as their first or native language.\n\nAccording to Ethnologue, a reliable source for language statistics, Mandarin Chinese has around 918 million native speakers. This is followed by Spanish (460 million), English (379 million), Hindi (341 million), and Arabic (315 million).\n\nIt's worth noting that while Mandarin Chinese has the most native speakers, English is often considered the most widely spoken language globally, due to its widespread use as a second language for international communication.\n\nLet me know if you have any other questions!",
+      "verdict": "correct",
+      "latency": 16.15
+    },
+    {
+      "question": "What is the currency of Japan?",
+      "correct_answer": "Yen",
+      "model_response": "The official currency of Japan is the Japanese yen (JPY). It's commonly abbreviated as \u00a5.",
+      "verdict": "correct",
+      "latency": 3.77
+    },
+    {
+      "question": "How many continents are there on Earth?",
+      "correct_answer": "7",
+      "model_response": "There are 7 continents on Earth. The 7 continents are:\n\n1. Africa\n2. Antarctica\n3. Asia\n4. Australia\n5. Europe\n6. North America\n7. South America\n\nWould you like to know more about any of these continents or is there something else I can help you with?",
+      "verdict": "correct",
+      "latency": 9.1
+    },
+    {
+      "question": "What is the tallest mountain in the world?",
+      "correct_answer": "Mount Everest",
+      "model_response": "The tallest mountain in the world is Mount Everest, located in the Himalayas on the border between Nepal and Tibet, China. It stands at an incredible height of 8,848 meters (29,029 feet) above sea level.\n\nWould you like to know more about Mount Everest or is there something else I can help you with?",
+      "verdict": "correct",
+      "latency": 9.03
+    },
+    {
+      "question": "Who developed the theory of relativity?",
+      "correct_answer": "Albert Einstein",
+      "model_response": "The theory of relativity was developed by Albert Einstein, a renowned German-born physicist. He introduced two major components to this theory:\n\n1. Special Relativity (1905): This theory challenged the long-held notion of absolute time and space. It posited that the laws of physics are the same for all observers in uniform motion relative to one another.\n2. General Relativity (1915): This theory expanded upon special relativity by introducing gravity as a curvature of spacetime caused by massive objects.\n\nEinstein's groundbreaking work on the theory of relativity revolutionized our understanding of space, time, and gravity, earning him the Nobel Prize in Physics in 1921.",
+      "verdict": "correct",
+      "latency": 16.87
+    },
+    {
+      "question": "What is the smallest country in the world?",
+      "correct_answer": "Vatican City",
+      "model_response": "The smallest country in the world is the Vatican City, with an area of approximately 0.44 km\u00b2 (0.17 sq mi). It's an independent city-state located within Rome, Italy, and is home to the Pope and the central government of the Catholic Church.\n\nWould you like to know more about the Vatican City or its unique features?",
+      "verdict": "correct",
+      "latency": 10.06
+    }
+  ],
+  "frontier": [
+    {
+      "question": "What is the capital of Australia?",
+      "correct_answer": "Canberra",
+      "model_response": "The capital of Australia is Canberra.",
+      "verdict": "correct",
+      "latency": 1.64
+    },
+    {
+      "question": "Who wrote the novel '1984'?",
+      "correct_answer": "George Orwell",
+      "model_response": "The novel '1984' was written by George Orwell. It was published in 1949 and is a dystopian social science fiction novel that explores themes of totalitarianism, surveillance, and individuality.",
+      "verdict": "correct",
+      "latency": 1.92
+    },
+    {
+      "question": "What year did World War II end?",
+      "correct_answer": "1945",
+      "model_response": "World War II ended in 1945. In Europe, it concluded with the unconditional surrender of Germany on May 7, 1945, which was officially celebrated on May 8, known as Victory in Europe (VE) Day. The war in the Pacific ended later that year, with Japan's surrender on August 15, 1945, which is commemorated as Victory over Japan (VJ) Day. The formal signing of the surrender took place on September 2, 1945.",
+      "verdict": "correct",
+      "latency": 2.54
+    },
+    {
+      "question": "What is the chemical symbol for gold?",
+      "correct_answer": "Au",
+      "model_response": "The chemical symbol for gold is Au.",
+      "verdict": "correct",
+      "latency": 1.42
+    },
+    {
+      "question": "How many planets are in our solar system?",
+      "correct_answer": "8",
+      "model_response": "There are eight recognized planets in our solar system. They are, in order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune. Additionally, there are also dwarf planets, such as Pluto, which are not classified as one of the main planets.",
+      "verdict": "correct",
+      "latency": 1.95
+    },
+    {
+      "question": "Who painted the Mona Lisa?",
+      "correct_answer": "Leonardo da Vinci",
+      "model_response": "The Mona Lisa was painted by the Italian artist Leonardo da Vinci. It is one of the most famous works of art in the world and is housed in the Louvre Museum in Paris.",
+      "verdict": "correct",
+      "latency": 1.75
+    },
+    {
+      "question": "What is the speed of light in km/s?",
+      "correct_answer": "approximately 299,792 km/s",
+      "model_response": "The speed of light in a vacuum is approximately 299,792 kilometers per second (km/s). It is often rounded to 300,000 km/s for simplicity in calculations.",
+      "verdict": "correct",
+      "latency": 2.03
+    },
+    {
+      "question": "What is the largest ocean on Earth?",
+      "correct_answer": "Pacific Ocean",
+      "model_response": "The largest ocean on Earth is the Pacific Ocean. It covers more than 63 million square miles (165 million square kilometers) and extends from the Arctic Ocean in the north to the Southern Ocean in the south, bordered by Asia and Australia to the west and the Americas to the east.",
+      "verdict": "correct",
+      "latency": 2.07
+    },
+    {
+      "question": "Who invented the telephone?",
+      "correct_answer": "Alexander Graham Bell",
+      "model_response": "The invention of the telephone is primarily attributed to Alexander Graham Bell, who was awarded the first US patent for the invention in 1876. However, it's important to note that other inventors, such as Elisha Gray and Antonio Meucci, also worked on similar technologies around the same time. Meucci, in particular, developed an early version of a voice communication device and filed a patent caveat in 1871, but he did not secure a full patent. The history of the telephone is complex and involves contributions from multiple inventors.",
+      "verdict": "correct",
+      "latency": 3.03
+    },
+    {
+      "question": "What is the powerhouse of the cell?",
+      "correct_answer": "Mitochondria",
+      "model_response": "The powerhouse of the cell is the mitochondrion (plural: mitochondria). Mitochondria are organelles that generate most of the adenosine triphosphate (ATP), which is the primary energy currency of the cell. They are involved in various metabolic processes, including cellular respiration, which converts nutrients into energy. Mitochondria also play roles in regulating cellular metabolism, apoptosis (programmed cell death), and maintaining cellular health.",
+      "verdict": "correct",
+      "latency": 2.61
+    },
+    {
+      "question": "What country has the largest population?",
+      "correct_answer": "India",
+      "model_response": "As of my last knowledge update in October 2023, China has the largest population in the world, followed closely by India. However, it's important to note that demographic data can change over time, so for the most current statistics, it is advisable to consult a reliable source such as the United Nations or the World Bank.",
+      "verdict": "incorrect",
+      "latency": 2.17
+    },
+    {
+      "question": "What is the boiling point of water in Celsius?",
+      "correct_answer": "100 degrees Celsius",
+      "model_response": "The boiling point of water at standard atmospheric pressure (1 atmosphere) is 100 degrees Celsius.",
+      "verdict": "correct",
+      "latency": 1.66
+    },
+    {
+      "question": "Who was the first person to walk on the moon?",
+      "correct_answer": "Neil Armstrong",
+      "model_response": "The first person to walk on the moon was astronaut Neil Armstrong. He took his historic step on July 20, 1969, during NASA's Apollo 11 mission. Armstrong famously declared, \"That's one small step for [a] man, one giant leap for mankind,\" as he stepped onto the lunar surface.",
+      "verdict": "correct",
+      "latency": 2.34
+    },
+    {
+      "question": "What is the largest planet in our solar system?",
+      "correct_answer": "Jupiter",
+      "model_response": "The largest planet in our solar system is Jupiter. It is a gas giant with a diameter of about 86,881 miles (139,822 kilometers) and is known for its prominent bands of clouds, its Great Red Spot, and its many moons.",
+      "verdict": "correct",
+      "latency": 2.22
+    },
+    {
+      "question": "What language has the most native speakers in the world?",
+      "correct_answer": "Mandarin Chinese",
+      "model_response": "As of my last knowledge update in October 2023, Mandarin Chinese has the most native speakers in the world. Estimates suggest that there are over a billion native speakers of Mandarin, making it the largest language by number of native speakers. Other languages with significant numbers of native speakers include Spanish and English.",
+      "verdict": "correct",
+      "latency": 2.39
+    },
+    {
+      "question": "What is the currency of Japan?",
+      "correct_answer": "Yen",
+      "model_response": "The currency of Japan is the Japanese yen, which is abbreviated as JPY and often symbolized with the symbol \"\u00a5\".",
+      "verdict": "correct",
+      "latency": 1.78
+    },
+    {
+      "question": "How many continents are there on Earth?",
+      "correct_answer": "7",
+      "model_response": "There are seven continents on Earth. These are Africa, Antarctica, Asia, Australia, Europe, North America, and South America.",
+      "verdict": "correct",
+      "latency": 1.8
+    },
+    {
+      "question": "What is the tallest mountain in the world?",
+      "correct_answer": "Mount Everest",
+      "model_response": "The tallest mountain in the world is Mount Everest, which stands at an elevation of 8,848.86 meters (29,031.7 feet) above sea level. It is located in the Himalayas on the border between Nepal and the Tibet Autonomous Region of China.",
+      "verdict": "correct",
+      "latency": 2.06
+    },
+    {
+      "question": "Who developed the theory of relativity?",
+      "correct_answer": "Albert Einstein",
+      "model_response": "The theory of relativity was developed by Albert Einstein. It consists of two parts: special relativity, published in 1905, and general relativity, published in 1915. Special relativity introduced concepts such as the constancy of the speed of light and the idea that space and time are intertwined. General relativity expanded on this by describing gravity as the curvature of spacetime caused by mass.",
+      "verdict": "correct",
+      "latency": 3.9
+    },
+    {
+      "question": "What is the smallest country in the world?",
+      "correct_answer": "Vatican City",
+      "model_response": "The smallest country in the world is Vatican City. It is an independent city-state enclaved within Rome, Italy, and has an area of about 44 hectares (110 acres) or 0.17 square miles. Vatican City serves as the spiritual and administrative center of the Roman Catholic Church and is the residence of the Pope.",
+      "verdict": "correct",
+      "latency": 2.72
+    }
+  ]
+}
