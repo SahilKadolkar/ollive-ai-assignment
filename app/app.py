@@ -4,6 +4,15 @@ import streamlit as st
 from oss_assistant import get_oss_chain, chat_oss
 from frontier_assistant import get_frontier_chain, chat_frontier
 
+import os
+from dotenv import load_dotenv
+load_dotenv()
+
+# LangSmith tracing
+os.environ["LANGCHAIN_TRACING_V2"] = os.getenv("LANGCHAIN_TRACING_V2", "false")
+os.environ["LANGCHAIN_API_KEY"] = os.getenv("LANGCHAIN_API_KEY", "")
+os.environ["LANGCHAIN_PROJECT"] = os.getenv("LANGCHAIN_PROJECT", "ollive-ai-assignment")
+
 st.set_page_config(page_title="Ollive AI Assignment", page_icon="🤖", layout="wide")
 st.title("🤖 LLM Comparison Assistant")
 st.caption("Compare LLaMA 3.2 (Open Source) vs GPT-4o-mini (Frontier)")
