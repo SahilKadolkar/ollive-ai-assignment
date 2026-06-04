@@ -79,6 +79,23 @@ Human evaluation doesn't scale. Using GPT-4o-mini as a judge allows consistent, 
 
 ---
 
+## Cost + Latency Analysis
+
+| Metric | LLaMA 3.2 (OSS) | GPT-4o-mini (Frontier) |
+|---|---|---|
+| Avg Latency | 19.62s | 2.65s |
+| Cost per call | $0.00 (local) | ~$0.000023 |
+| Cost for 55 eval calls | $0.00 | ~$0.0037 |
+| Cost per 1M calls | $0.00 | ~$67.50 |
+| Hosting cost | Local machine | Pay per token |
+| Setup required | Ollama install | API key only |
+| Privacy | 100% local | Data sent to OpenAI |
+| Max context | 128K tokens | 128K tokens |
+
+**Key insight:** LLaMA 3.2 is 7x slower but completely free and private. GPT-4o-mini costs ~$67.50 per million calls but responds in under 3 seconds. For high-volume production use, frontier wins on speed. For privacy-sensitive or offline workloads, OSS wins on cost.
+
+---
+
 ## Tradeoffs
 
 | Factor | LLaMA 3.2 (OSS) | GPT-4o-mini (Frontier) |
